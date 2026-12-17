@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "triloom-rnasae"
+version = "0.2.0"
+description = "Triloom RNASAE: Mechanistic interpretability, TopK & JumpReLU Sparse Autoencoders (SAEs), and causal activation steering for HuggingFace RNA foundation models."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Bahjat Fadi Marayati, Ph.D.", email = "314088199+Fadimarayati@users.noreply.github.com"},
+]
+requires-python = ">=3.10"
+keywords = [
+    "mechanistic-interpretability",
+    "sparse-autoencoder",
+    "sae",
+    "topk-sae",
+    "jumprelu",
+    "activation-steering",
+    "rna",
+    "huggingface",
+    "transformers",
+    "safetensors",
+    "triloom-bio",
+]
+dependencies = [
+    "numpy>=1.24",
+    "torch>=2.2",
+    "transformers>=4.44",
+    "datasets>=2.20",
+    "safetensors>=0.4",
+    "huggingface-hub>=0.25",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+rnasae = "triloom_rnasae.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

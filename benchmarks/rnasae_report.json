@@ -1,0 +1,570 @@
+{
+  "backbone_config": {
+    "vocab_size": 8,
+    "hidden_size": 96,
+    "intermediate_size": 288,
+    "num_hidden_layers": 3,
+    "num_attention_heads": 4,
+    "max_position_embeddings": 256,
+    "rms_norm_eps": 1e-06,
+    "rope_theta": 10000.0,
+    "transformers_version": "5.27.1",
+    "architectures": [
+      "RNAMaskedBackbone"
+    ],
+    "output_hidden_states": false,
+    "return_dict": true,
+    "dtype": "float32",
+    "chunk_size_feed_forward": 0,
+    "is_encoder_decoder": false,
+    "id2label": {
+      "0": "LABEL_0",
+      "1": "LABEL_1"
+    },
+    "label2id": {
+      "LABEL_0": 0,
+      "LABEL_1": 1
+    },
+    "problem_type": null,
+    "_name_or_path": "",
+    "pad_token_id": 0,
+    "auto_map": {
+      "AutoModel": "rna_backbone.RNAMaskedBackbone",
+      "AutoConfig": "rna_backbone.RNABackboneConfig"
+    },
+    "model_type": "triloom_rnasae_backbone",
+    "output_attentions": false
+  },
+  "sae_config": {
+    "d_in": 96,
+    "d_sae": 384,
+    "architecture": "topk",
+    "k": 12,
+    "auxk": 24,
+    "auxk_coef": 0.03125,
+    "jumprelu_init_threshold": 0.08,
+    "jumprelu_bandwidth": 0.05,
+    "l0_coef": 0.001,
+    "hook_layer": -1,
+    "backbone_model_id": "fadimarayati/triloom-rnasae-topk",
+    "transformers_version": "5.27.1",
+    "architectures": [
+      "RNASparseAutoencoder"
+    ],
+    "output_hidden_states": false,
+    "return_dict": true,
+    "dtype": "float32",
+    "chunk_size_feed_forward": 0,
+    "is_encoder_decoder": false,
+    "id2label": {
+      "0": "LABEL_0",
+      "1": "LABEL_1"
+    },
+    "label2id": {
+      "LABEL_0": 0,
+      "LABEL_1": 1
+    },
+    "problem_type": null,
+    "_name_or_path": "",
+    "auto_map": {
+      "AutoModel": "sae.RNASparseAutoencoder",
+      "AutoConfig": "sae.RNASAEConfig"
+    },
+    "model_type": "triloom_rnasae",
+    "output_attentions": false
+  },
+  "harvested_tokens": 15855,
+  "backbone_final_metrics": {
+    "epoch": 36.0,
+    "total_loss": 1.8778,
+    "pairing_bce": 0.5574,
+    "fitness_mse": 0.1475
+  },
+  "sae_final_metrics": {
+    "epoch": 32.0,
+    "mse_loss": 0.00426,
+    "fve_r2": 0.993,
+    "mean_l0": 12.0,
+    "aux_loss": 0.00404,
+    "dead_fraction": 0.4896
+  },
+  "sparsity_pareto": [
+    {
+      "architecture": "TopK",
+      "target_k": 4,
+      "mean_l0": 4.0,
+      "fve_r2": 0.9587,
+      "mse_loss": 0.02507,
+      "dead_fraction": 0.7161,
+      "active_latents": 109,
+      "d_sae": 384
+    },
+    {
+      "architecture": "TopK",
+      "target_k": 8,
+      "mean_l0": 8.0,
+      "fve_r2": 0.9856,
+      "mse_loss": 0.00877,
+      "dead_fraction": 0.4948,
+      "active_latents": 194,
+      "d_sae": 384
+    },
+    {
+      "architecture": "TopK",
+      "target_k": 12,
+      "mean_l0": 12.0,
+      "fve_r2": 0.993,
+      "mse_loss": 0.00426,
+      "dead_fraction": 0.3203,
+      "active_latents": 261,
+      "d_sae": 384
+    },
+    {
+      "architecture": "TopK",
+      "target_k": 24,
+      "mean_l0": 24.0,
+      "fve_r2": 0.9983,
+      "mse_loss": 0.00105,
+      "dead_fraction": 0.0781,
+      "active_latents": 354,
+      "d_sae": 384
+    },
+    {
+      "architecture": "JumpReLU",
+      "target_k": 0,
+      "mean_l0": 7.77,
+      "fve_r2": 0.9857,
+      "mse_loss": 0.00869,
+      "dead_fraction": 0.776,
+      "active_latents": 86,
+      "d_sae": 384
+    }
+  ],
+  "feature_atlas_summary": {
+    "d_sae": 384,
+    "active_features": 122,
+    "dead_features": 262,
+    "dead_fraction": 0.6823,
+    "high_purity_features_r_ge_0_30": 5,
+    "by_category": {
+      "composition_shortcut": 14,
+      "biophysical_structure": 4,
+      "polysemantic": 104
+    },
+    "by_dominant_concept_r_ge_0_25": {
+      "gc_composition_shortcut": 7,
+      "au_rich_tract": 1,
+      "unpaired_loop_base": 2
+    }
+  },
+  "top_20_monosemantic_features": [
+    {
+      "latent_id": 80,
+      "dominant_concept": "gc_composition_shortcut",
+      "top_pearson_r": 0.3723,
+      "second_concept": "cpg_dinucleotide",
+      "second_pearson_r": 0.261,
+      "monosemanticity_margin": 0.1112,
+      "auroc": 0.667,
+      "activation_freq": 0.246,
+      "mean_active_val": 1.1802,
+      "max_activation": 4.6391,
+      "category": "composition_shortcut",
+      "top_motifs": [
+        "cccc[C]cccc",
+        "cccc[G]ugcg",
+        "cgcc[C]ggcg"
+      ]
+    },
+    {
+      "latent_id": 247,
+      "dominant_concept": "gc_composition_shortcut",
+      "top_pearson_r": 0.3583,
+      "second_concept": "paired_stem_base",
+      "second_pearson_r": 0.3068,
+      "monosemanticity_margin": 0.0516,
+      "auroc": 0.7194,
+      "activation_freq": 0.537,
+      "mean_active_val": 3.5392,
+      "max_activation": 8.2821,
+      "category": "composition_shortcut",
+      "top_motifs": [
+        "cguc[G]cccg",
+        "uccc[G]cguc",
+        "uccc[G]cgug"
+      ]
+    },
+    {
+      "latent_id": 184,
+      "dominant_concept": "gc_composition_shortcut",
+      "top_pearson_r": 0.3498,
+      "second_concept": "cpg_dinucleotide",
+      "second_pearson_r": 0.2432,
+      "monosemanticity_margin": 0.1066,
+      "auroc": 0.6542,
+      "activation_freq": 0.2178,
+      "mean_active_val": 1.3092,
+      "max_activation": 3.8659,
+      "category": "composition_shortcut",
+      "top_motifs": [
+        "ggag[G]ucc",
+        "ugca[G]gu",
+        "caac[C]u"
+      ]
+    },
+    {
+      "latent_id": 47,
+      "dominant_concept": "gc_composition_shortcut",
+      "top_pearson_r": 0.3245,
+      "second_concept": "cpg_dinucleotide",
+      "second_pearson_r": 0.1958,
+      "monosemanticity_margin": 0.1287,
+      "auroc": 0.5936,
+      "activation_freq": 0.0688,
+      "mean_active_val": 0.3348,
+      "max_activation": 0.8056,
+      "category": "composition_shortcut",
+      "top_motifs": [
+        "cgag[A]ggcg",
+        "ccga[G]aggc",
+        "ccgc[C]guu"
+      ]
+    },
+    {
+      "latent_id": 242,
+      "dominant_concept": "gc_composition_shortcut",
+      "top_pearson_r": 0.3045,
+      "second_concept": "cpg_dinucleotide",
+      "second_pearson_r": 0.2423,
+      "monosemanticity_margin": 0.0622,
+      "auroc": 0.6632,
+      "activation_freq": 0.2802,
+      "mean_active_val": 0.7817,
+      "max_activation": 2.0089,
+      "category": "composition_shortcut",
+      "top_motifs": [
+        "cggg[G]ccgc",
+        "cagg[G]gcgu",
+        "ccug[G]cucc"
+      ]
+    },
+    {
+      "latent_id": 268,
+      "dominant_concept": "gc_composition_shortcut",
+      "top_pearson_r": 0.297,
+      "second_concept": "cpg_dinucleotide",
+      "second_pearson_r": 0.2818,
+      "monosemanticity_margin": 0.0152,
+      "auroc": 0.6813,
+      "activation_freq": 0.3822,
+      "mean_active_val": 3.0685,
+      "max_activation": 5.7936,
+      "category": "composition_shortcut",
+      "top_motifs": [
+        "ucgg[C]agug",
+        "ccgc[C]ucgu",
+        "cccc[C]cgcc"
+      ]
+    },
+    {
+      "latent_id": 156,
+      "dominant_concept": "au_rich_tract",
+      "top_pearson_r": 0.2714,
+      "second_concept": "uaug_start_motif",
+      "second_pearson_r": 0.2028,
+      "monosemanticity_margin": 0.0686,
+      "auroc": 0.6949,
+      "activation_freq": 0.4696,
+      "mean_active_val": 1.459,
+      "max_activation": 4.9113,
+      "category": "composition_shortcut",
+      "top_motifs": [
+        "uugg[A]augg",
+        "uagu[A]uggc",
+        "agaa[A]au"
+      ]
+    },
+    {
+      "latent_id": 2,
+      "dominant_concept": "unpaired_loop_base",
+      "top_pearson_r": 0.2582,
+      "second_concept": "au_rich_tract",
+      "second_pearson_r": 0.2426,
+      "monosemanticity_margin": 0.0156,
+      "auroc": 0.6555,
+      "activation_freq": 0.4214,
+      "mean_active_val": 3.6784,
+      "max_activation": 6.8066,
+      "category": "biophysical_structure",
+      "top_motifs": [
+        "agag[A]ggga",
+        "uacu[A]aauc",
+        "ugag[A]gagg"
+      ]
+    },
+    {
+      "latent_id": 16,
+      "dominant_concept": "unpaired_loop_base",
+      "top_pearson_r": 0.2556,
+      "second_concept": "purine_kozak_tract",
+      "second_pearson_r": 0.1659,
+      "monosemanticity_margin": 0.0897,
+      "auroc": 0.6596,
+      "activation_freq": 0.3943,
+      "mean_active_val": 2.2552,
+      "max_activation": 7.6348,
+      "category": "biophysical_structure",
+      "top_motifs": [
+        "caua[G]cuau",
+        "aauc[G]ggcg",
+        "aagc[G]cgag"
+      ]
+    },
+    {
+      "latent_id": 200,
+      "dominant_concept": "gc_composition_shortcut",
+      "top_pearson_r": 0.2538,
+      "second_concept": "cpg_dinucleotide",
+      "second_pearson_r": 0.2158,
+      "monosemanticity_margin": 0.038,
+      "auroc": 0.63,
+      "activation_freq": 0.2203,
+      "mean_active_val": 0.912,
+      "max_activation": 2.8784,
+      "category": "composition_shortcut",
+      "top_motifs": [
+        "caag[C]aguu",
+        "cgcc[G]ccgg",
+        "ggcg[G]gcgu"
+      ]
+    },
+    {
+      "latent_id": 270,
+      "dominant_concept": "unpaired_loop_base",
+      "top_pearson_r": 0.2034,
+      "second_concept": "purine_kozak_tract",
+      "second_pearson_r": 0.1552,
+      "monosemanticity_margin": 0.0482,
+      "auroc": 0.6069,
+      "activation_freq": 0.1377,
+      "mean_active_val": 0.6389,
+      "max_activation": 1.3447,
+      "category": "biophysical_structure",
+      "top_motifs": [
+        "gaga[A]ggau",
+        "cgag[A]agga",
+        "cuug[G]gaga"
+      ]
+    },
+    {
+      "latent_id": 51,
+      "dominant_concept": "au_rich_tract",
+      "top_pearson_r": 0.1927,
+      "second_concept": "uaug_start_motif",
+      "second_pearson_r": 0.1372,
+      "monosemanticity_margin": 0.0555,
+      "auroc": 0.6455,
+      "activation_freq": 0.4825,
+      "mean_active_val": 3.023,
+      "max_activation": 9.2315,
+      "category": "composition_shortcut",
+      "top_motifs": [
+        "ugcg[G]ccug",
+        "gaaa[G]caaa",
+        "accg[G]ggua"
+      ]
+    },
+    {
+      "latent_id": 48,
+      "dominant_concept": "au_rich_tract",
+      "top_pearson_r": 0.1885,
+      "second_concept": "paired_stem_base",
+      "second_pearson_r": 0.166,
+      "monosemanticity_margin": 0.0225,
+      "auroc": 0.6196,
+      "activation_freq": 0.2659,
+      "mean_active_val": 2.0024,
+      "max_activation": 5.4532,
+      "category": "composition_shortcut",
+      "top_motifs": [
+        "guua[U]gggu",
+        "gaaa[U]ggug",
+        "gaaa[U]ggag"
+      ]
+    },
+    {
+      "latent_id": 60,
+      "dominant_concept": "cpg_dinucleotide",
+      "top_pearson_r": 0.1866,
+      "second_concept": "gc_composition_shortcut",
+      "second_pearson_r": 0.1516,
+      "monosemanticity_margin": 0.035,
+      "auroc": 0.6516,
+      "activation_freq": 0.2779,
+      "mean_active_val": 1.7217,
+      "max_activation": 5.0588,
+      "category": "composition_shortcut",
+      "top_motifs": [
+        "cuag[G]gaug",
+        "ccua[G]ggau",
+        "cgua[G]ggau"
+      ]
+    },
+    {
+      "latent_id": 118,
+      "dominant_concept": "gc_composition_shortcut",
+      "top_pearson_r": 0.1866,
+      "second_concept": "cpg_dinucleotide",
+      "second_pearson_r": 0.1469,
+      "monosemanticity_margin": 0.0396,
+      "auroc": 0.5433,
+      "activation_freq": 0.0349,
+      "mean_active_val": 0.4514,
+      "max_activation": 1.637,
+      "category": "composition_shortcut",
+      "top_motifs": [
+        "gcac[G]g",
+        "ggac[G]g",
+        "cgcc[G]ccg"
+      ]
+    },
+    {
+      "latent_id": 40,
+      "dominant_concept": "au_rich_tract",
+      "top_pearson_r": 0.1849,
+      "second_concept": "stop_codon_motif",
+      "second_pearson_r": 0.1464,
+      "monosemanticity_margin": 0.0385,
+      "auroc": 0.5848,
+      "activation_freq": 0.1091,
+      "mean_active_val": 0.5043,
+      "max_activation": 2.4716,
+      "category": "composition_shortcut",
+      "top_motifs": [
+        "acag[A]aagc",
+        "ugau[A]ugaa",
+        "uauc[A]agag"
+      ]
+    },
+    {
+      "latent_id": 9,
+      "dominant_concept": "cpg_dinucleotide",
+      "top_pearson_r": 0.1813,
+      "second_concept": "gc_composition_shortcut",
+      "second_pearson_r": 0.1365,
+      "monosemanticity_margin": 0.0448,
+      "auroc": 0.6468,
+      "activation_freq": 0.2759,
+      "mean_active_val": 0.8288,
+      "max_activation": 1.8651,
+      "category": "composition_shortcut",
+      "top_motifs": [
+        "gaau[C]acuu",
+        "[C]ucga",
+        "ugaa[C]agga"
+      ]
+    },
+    {
+      "latent_id": 79,
+      "dominant_concept": "paired_stem_base",
+      "top_pearson_r": 0.181,
+      "second_concept": "gc_composition_shortcut",
+      "second_pearson_r": 0.0455,
+      "monosemanticity_margin": 0.1355,
+      "auroc": 0.5601,
+      "activation_freq": 0.1521,
+      "mean_active_val": 0.5489,
+      "max_activation": 1.7928,
+      "category": "biophysical_structure",
+      "top_motifs": [
+        "gcuu[A]uauu",
+        "augg[A]guua",
+        "uugg[A]guua"
+      ]
+    },
+    {
+      "latent_id": 23,
+      "dominant_concept": "cpg_dinucleotide",
+      "top_pearson_r": 0.1783,
+      "second_concept": "gc_composition_shortcut",
+      "second_pearson_r": 0.1039,
+      "monosemanticity_margin": 0.0744,
+      "auroc": 0.659,
+      "activation_freq": 0.3123,
+      "mean_active_val": 1.8096,
+      "max_activation": 3.6996,
+      "category": "polysemantic",
+      "top_motifs": [
+        "ucgu[C]uugu",
+        "augc[C]uacu",
+        "ccu[C]ggag"
+      ]
+    },
+    {
+      "latent_id": 1,
+      "dominant_concept": "au_rich_tract",
+      "top_pearson_r": 0.1652,
+      "second_concept": "stop_codon_motif",
+      "second_pearson_r": 0.1059,
+      "monosemanticity_margin": 0.0593,
+      "auroc": 0.6014,
+      "activation_freq": 0.1796,
+      "mean_active_val": 0.7452,
+      "max_activation": 2.5092,
+      "category": "polysemantic",
+      "top_motifs": [
+        "ugcg[U]cgag",
+        "cgaa[U]gcug",
+        "cugc[U]gaac"
+      ]
+    }
+  ],
+  "causal_steering": [
+    {
+      "condition": "1. Unpatched Backbone (Baseline)",
+      "epistatic_rescue_rate": 0.55,
+      "stem_rescue_rate": 0.6,
+      "uaug_rescue_rate": 0.4,
+      "mean_rescue_margin": -0.0034,
+      "shortcut_reliance_index": 0.8003,
+      "eulerian_sensitivity_ratio": 0.3648,
+      "num_edited_latents": 0
+    },
+    {
+      "condition": "2. SAE Reconstruction Patch (Faithfulness)",
+      "epistatic_rescue_rate": 0.55,
+      "stem_rescue_rate": 0.6,
+      "uaug_rescue_rate": 0.4,
+      "mean_rescue_margin": -0.003,
+      "shortcut_reliance_index": 0.8001,
+      "eulerian_sensitivity_ratio": 0.3634,
+      "num_edited_latents": 0
+    },
+    {
+      "condition": "3. Ablate Discovered Structure/Motif Latents",
+      "epistatic_rescue_rate": 0.4,
+      "stem_rescue_rate": 0.4667,
+      "uaug_rescue_rate": 0.2,
+      "mean_rescue_margin": -0.0241,
+      "shortcut_reliance_index": 0.7919,
+      "eulerian_sensitivity_ratio": 0.32,
+      "num_edited_latents": 2
+    },
+    {
+      "condition": "4. Suppress Shortcut + Amplify Structure Latents",
+      "epistatic_rescue_rate": 0.55,
+      "stem_rescue_rate": 0.6667,
+      "uaug_rescue_rate": 0.2,
+      "mean_rescue_margin": 0.0274,
+      "shortcut_reliance_index": 0.7952,
+      "eulerian_sensitivity_ratio": 0.3732,
+      "num_edited_latents": 10
+    }
+  ],
+  "parquet_sha256": {
+    "feature_atlas/test-00000-of-00001.parquet": "d212c9e45abd01e526721c8e067f2f36692b0965ac1bb612c2b30ceeb83b8dd8",
+    "sparsity_pareto/test-00000-of-00001.parquet": "f71699be8d79b5399ec1ebebdd6316cc8dd245aabb84e21cbbab3e3301e7e95b",
+    "causal_steering/test-00000-of-00001.parquet": "bf35033da53689f3bd2f07bbea32a23eb8af6ab196857c347fd27027bc961ff8"
+  },
+  "svg_figure": "benchmarks/rnasae_diagnostics.svg"
+}

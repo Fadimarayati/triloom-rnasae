@@ -1,0 +1,342 @@
+[
+  {
+    "quartet_id": "IRE-01",
+    "family": "Human_FTL_5UTR_IRE",
+    "mechanism": "compensatory_stem_rescue",
+    "wt_seq": "GUUCUCGCUUCCAGUGUGAAGCGGAAC",
+    "break_seq": "GUUGUCGCUUCCAGUGUGAAGCGGAAC",
+    "rescue_seq": "GUUGUCGCUUCCAGUGUGAAGCGCAAC",
+    "null_seq": "GCUCACGUUUCGAAGUGUGAAGGCCUC",
+    "structure_dotbracket": "(((((.(((((......))))))))))",
+    "edited_positions": [
+      3,
+      23
+    ],
+    "expected_wt_higher": true,
+    "description": "Human_FTL_5UTR_IRE: pair (3,23) C-G -> break GxG (d=1) -> rescue G-C (d=2)",
+    "metadata": {}
+  },
+  {
+    "quartet_id": "IRE-02",
+    "family": "Human_FTL_5UTR_IRE",
+    "mechanism": "compensatory_stem_rescue",
+    "wt_seq": "GUUCUCGCUUCCAGUGUGAAGCGGAAC",
+    "break_seq": "GUUCUCGGUUCCAGUGUGAAGCGGAAC",
+    "rescue_seq": "GUUCUCGGUUCCAGUGUGAACCGGAAC",
+    "null_seq": "GCUGUCGGUCCUGAACAGUUUCGAAGC",
+    "structure_dotbracket": "(((((.(((((......))))))))))",
+    "edited_positions": [
+      7,
+      20
+    ],
+    "expected_wt_higher": true,
+    "description": "Human_FTL_5UTR_IRE: pair (7,20) C-G -> break GxG (d=1) -> rescue G-C (d=2)",
+    "metadata": {}
+  },
+  {
+    "quartet_id": "IRE-03",
+    "family": "Human_FTL_5UTR_IRE",
+    "mechanism": "compensatory_stem_rescue",
+    "wt_seq": "GUUCUCGCUUCCAGUGUGAAGCGGAAC",
+    "break_seq": "GAUCUCGCUUCCAGUGUGAAGCGGAAC",
+    "rescue_seq": "GAUCUCGCUUCCAGUGUGAAGCGGAUC",
+    "null_seq": "GUUGAGAAAGGUUGCUCGUCACCUCGC",
+    "structure_dotbracket": "(((((.(((((......))))))))))",
+    "edited_positions": [
+      1,
+      25
+    ],
+    "expected_wt_higher": true,
+    "description": "Human_FTL_5UTR_IRE: pair (1,25) U-A -> break AxA (d=1) -> rescue A-U (d=2)",
+    "metadata": {}
+  },
+  {
+    "quartet_id": "IRE-04",
+    "family": "Human_FTL_5UTR_IRE",
+    "mechanism": "compensatory_stem_rescue",
+    "wt_seq": "GUUCUCGCUUCCAGUGUGAAGCGGAAC",
+    "break_seq": "GUACUCGCUUCCAGUGUGAAGCGGAAC",
+    "rescue_seq": "GUACUCGCUUCCAGUGUGAAGCGGUAC",
+    "null_seq": "GUCCGGCUCGUCUUGUUGCAAGAAGAC",
+    "structure_dotbracket": "(((((.(((((......))))))))))",
+    "edited_positions": [
+      2,
+      24
+    ],
+    "expected_wt_higher": true,
+    "description": "Human_FTL_5UTR_IRE: pair (2,24) U-A -> break AxA (d=1) -> rescue A-U (d=2)",
+    "metadata": {}
+  },
+  {
+    "quartet_id": "IRE-05",
+    "family": "Human_FTL_5UTR_IRE",
+    "mechanism": "compensatory_stem_rescue",
+    "wt_seq": "GUUCUCGCUUCCAGUGUGAAGCGGAAC",
+    "break_seq": "GUUCUCGCAUCCAGUGUGAAGCGGAAC",
+    "rescue_seq": "GUUCUCGCAUCCAGUGUGAUGCGGAAC",
+    "null_seq": "GGUUGCUCGUCAGAAGCCUUGUCGAAC",
+    "structure_dotbracket": "(((((.(((((......))))))))))",
+    "edited_positions": [
+      8,
+      19
+    ],
+    "expected_wt_higher": true,
+    "description": "Human_FTL_5UTR_IRE: pair (8,19) U-A -> break AxA (d=1) -> rescue A-U (d=2)",
+    "metadata": {}
+  },
+  {
+    "quartet_id": "ADD-01",
+    "family": "Adenine_Riboswitch_1Y26",
+    "mechanism": "compensatory_stem_rescue",
+    "wt_seq": "CGCUUCAUAUAAUCCUAAUGAUAUGGUUUAGGAUUUCUACCAAGAGCCUUAAACGCUCUUGAUAUGAAGCG",
+    "break_seq": "CCCUUCAUAUAAUCCUAAUGAUAUGGUUUAGGAUUUCUACCAAGAGCCUUAAACGCUCUUGAUAUGAAGCG",
+    "rescue_seq": "CCCUUCAUAUAAUCCUAAUGAUAUGGUUUAGGAUUUCUACCAAGAGCCUUAAACGCUCUUGAUAUGAAGGG",
+    "null_seq": "CCUAAUCGAUAGCCUAAUUAGAUCUUGUAAUAUUUGCCGGCAAUACGAGCUACUGAAUUUCUGAUUCAAGG",
+    "structure_dotbracket": "(((((((((...((((((.........))))))........((((((.......))))))..)))))))))",
+    "edited_positions": [
+      1,
+      69
+    ],
+    "expected_wt_higher": true,
+    "description": "Adenine_Riboswitch_1Y26: pair (1,69) G-C -> break CxC (d=1) -> rescue C-G (d=2)",
+    "metadata": {}
+  },
+  {
+    "quartet_id": "ADD-02",
+    "family": "Adenine_Riboswitch_1Y26",
+    "mechanism": "compensatory_stem_rescue",
+    "wt_seq": "CGCUUCAUAUAAUCCUAAUGAUAUGGUUUAGGAUUUCUACCAAGAGCCUUAAACGCUCUUGAUAUGAAGCG",
+    "break_seq": "CGGUUCAUAUAAUCCUAAUGAUAUGGUUUAGGAUUUCUACCAAGAGCCUUAAACGCUCUUGAUAUGAAGCG",
+    "rescue_seq": "CGGUUCAUAUAAUCCUAAUGAUAUGGUUUAGGAUUUCUACCAAGAGCCUUAAACGCUCUUGAUAUGAACCG",
+    "null_seq": "CUCAUACAAUUUAUUUAACUAAUGAGUAUUUGCUAGAUCGGCCCUAGCUGCGAUCGGAUUGAAAAUCCUAG",
+    "structure_dotbracket": "(((((((((...((((((.........))))))........((((((.......))))))..)))))))))",
+    "edited_positions": [
+      2,
+      68
+    ],
+    "expected_wt_higher": true,
+    "description": "Adenine_Riboswitch_1Y26: pair (2,68) C-G -> break GxG (d=1) -> rescue G-C (d=2)",
+    "metadata": {}
+  },
+  {
+    "quartet_id": "ADD-03",
+    "family": "Adenine_Riboswitch_1Y26",
+    "mechanism": "compensatory_stem_rescue",
+    "wt_seq": "CGCUUCAUAUAAUCCUAAUGAUAUGGUUUAGGAUUUCUACCAAGAGCCUUAAACGCUCUUGAUAUGAAGCG",
+    "break_seq": "CGCUUGAUAUAAUCCUAAUGAUAUGGUUUAGGAUUUCUACCAAGAGCCUUAAACGCUCUUGAUAUGAAGCG",
+    "rescue_seq": "CGCUUGAUAUAAUCCUAAUGAUAUGGUUUAGGAUUUCUACCAAGAGCCUUAAACGCUCUUGAUAUCAAGCG",
+    "null_seq": "CUUGCGCGGCCUCUACCAUAUGAUAGAAAUUAGCUCUUCCGACAGGAUAAGAUAAAUAUCUUAAUUGUUUG",
+    "structure_dotbracket": "(((((((((...((((((.........))))))........((((((.......))))))..)))))))))",
+    "edited_positions": [
+      5,
+      65
+    ],
+    "expected_wt_higher": true,
+    "description": "Adenine_Riboswitch_1Y26: pair (5,65) C-G -> break GxG (d=1) -> rescue G-C (d=2)",
+    "metadata": {}
+  },
+  {
+    "quartet_id": "ADD-04",
+    "family": "Adenine_Riboswitch_1Y26",
+    "mechanism": "compensatory_stem_rescue",
+    "wt_seq": "CGCUUCAUAUAAUCCUAAUGAUAUGGUUUAGGAUUUCUACCAAGAGCCUUAAACGCUCUUGAUAUGAAGCG",
+    "break_seq": "CGCUUCAUAUAAUGCUAAUGAUAUGGUUUAGGAUUUCUACCAAGAGCCUUAAACGCUCUUGAUAUGAAGCG",
+    "rescue_seq": "CGCUUCAUAUAAUGCUAAUGAUAUGGUUUAGCAUUUCUACCAAGAGCCUUAAACGCUCUUGAUAUGAAGCG",
+    "null_seq": "CCACCUAUAUCGCGGCACGCUUUUUAAUAAUAUUGAAAUAUCUUGAGAGAAGUCUGAUGGCUCCUUAUAAG",
+    "structure_dotbracket": "(((((((((...((((((.........))))))........((((((.......))))))..)))))))))",
+    "edited_positions": [
+      13,
+      31
+    ],
+    "expected_wt_higher": true,
+    "description": "Adenine_Riboswitch_1Y26: pair (13,31) C-G -> break GxG (d=1) -> rescue G-C (d=2)",
+    "metadata": {}
+  },
+  {
+    "quartet_id": "ADD-05",
+    "family": "Adenine_Riboswitch_1Y26",
+    "mechanism": "compensatory_stem_rescue",
+    "wt_seq": "CGCUUCAUAUAAUCCUAAUGAUAUGGUUUAGGAUUUCUACCAAGAGCCUUAAACGCUCUUGAUAUGAAGCG",
+    "break_seq": "CGCUUCAUAUAAUCGUAAUGAUAUGGUUUAGGAUUUCUACCAAGAGCCUUAAACGCUCUUGAUAUGAAGCG",
+    "rescue_seq": "CGCUUCAUAUAAUCGUAAUGAUAUGGUUUACGAUUUCUACCAAGAGCCUUAAACGCUCUUGAUAUGAAGCG",
+    "null_seq": "CGAAUAUUCUUAUAAUCCCCUUUGAGCAUAAUCUGCGCUAUAGAAGCAUUUCUGAUUAAACGGACUGUAGG",
+    "structure_dotbracket": "(((((((((...((((((.........))))))........((((((.......))))))..)))))))))",
+    "edited_positions": [
+      14,
+      30
+    ],
+    "expected_wt_higher": true,
+    "description": "Adenine_Riboswitch_1Y26: pair (14,30) C-G -> break GxG (d=1) -> rescue G-C (d=2)",
+    "metadata": {}
+  },
+  {
+    "quartet_id": "SAM-01",
+    "family": "SAM_I_Riboswitch_Helix",
+    "mechanism": "compensatory_stem_rescue",
+    "wt_seq": "CUCUUAUCAAGAGCAGAGGGACUGCUCUGCGAAAGAUAAGAG",
+    "break_seq": "CUGUUAUCAAGAGCAGAGGGACUGCUCUGCGAAAGAUAAGAG",
+    "rescue_seq": "CUGUUAUCAAGAGCAGAGGGACUGCUCUGCGAAAGAUAACAG",
+    "null_seq": "CAAAGAUCGCUUAGAGAAAGACUCUCUAGCAUGGAGGCUGAG",
+    "structure_dotbracket": "((((((((....((((((......))))))....))))))))",
+    "edited_positions": [
+      2,
+      39
+    ],
+    "expected_wt_higher": true,
+    "description": "SAM_I_Riboswitch_Helix: pair (2,39) C-G -> break GxG (d=1) -> rescue G-C (d=2)",
+    "metadata": {}
+  },
+  {
+    "quartet_id": "SAM-02",
+    "family": "SAM_I_Riboswitch_Helix",
+    "mechanism": "compensatory_stem_rescue",
+    "wt_seq": "CUCUUAUCAAGAGCAGAGGGACUGCUCUGCGAAAGAUAAGAG",
+    "break_seq": "CUCUUAUCAAGAGGAGAGGGACUGCUCUGCGAAAGAUAAGAG",
+    "rescue_seq": "CUCUUAUCAAGAGGAGAGGGACUGCUCUCCGAAAGAUAAGAG",
+    "null_seq": "CUCUGAAGAGAAUCUUAACUGCAGCUAGGAAUCAGAGAGGCG",
+    "structure_dotbracket": "((((((((....((((((......))))))....))))))))",
+    "edited_positions": [
+      13,
+      28
+    ],
+    "expected_wt_higher": true,
+    "description": "SAM_I_Riboswitch_Helix: pair (13,28) C-G -> break GxG (d=1) -> rescue G-C (d=2)",
+    "metadata": {}
+  },
+  {
+    "quartet_id": "SAM-03",
+    "family": "SAM_I_Riboswitch_Helix",
+    "mechanism": "compensatory_stem_rescue",
+    "wt_seq": "CUCUUAUCAAGAGCAGAGGGACUGCUCUGCGAAAGAUAAGAG",
+    "break_seq": "CUCUUAUCAAGAGCACAGGGACUGCUCUGCGAAAGAUAAGAG",
+    "rescue_seq": "CUCUUAUCAAGAGCACAGGGACUGCUGUGCGAAAGAUAAGAG",
+    "null_seq": "CUCUAAUACUUCAGAAGCGCUCUGCAUGAGAGAGGGAAAGAG",
+    "structure_dotbracket": "((((((((....((((((......))))))....))))))))",
+    "edited_positions": [
+      15,
+      26
+    ],
+    "expected_wt_higher": true,
+    "description": "SAM_I_Riboswitch_Helix: pair (15,26) G-C -> break CxC (d=1) -> rescue C-G (d=2)",
+    "metadata": {}
+  },
+  {
+    "quartet_id": "SAM-04",
+    "family": "SAM_I_Riboswitch_Helix",
+    "mechanism": "compensatory_stem_rescue",
+    "wt_seq": "CUCUUAUCAAGAGCAGAGGGACUGCUCUGCGAAAGAUAAGAG",
+    "break_seq": "CACUUAUCAAGAGCAGAGGGACUGCUCUGCGAAAGAUAAGAG",
+    "rescue_seq": "CACUUAUCAAGAGCAGAGGGACUGCUCUGCGAAAGAUAAGUG",
+    "null_seq": "CUUCAGGCUAGAAGCUCUCUGAUGAAGCAGGAUAAAGACGAG",
+    "structure_dotbracket": "((((((((....((((((......))))))....))))))))",
+    "edited_positions": [
+      1,
+      40
+    ],
+    "expected_wt_higher": true,
+    "description": "SAM_I_Riboswitch_Helix: pair (1,40) U-A -> break AxA (d=1) -> rescue A-U (d=2)",
+    "metadata": {}
+  },
+  {
+    "quartet_id": "SAM-05",
+    "family": "SAM_I_Riboswitch_Helix",
+    "mechanism": "compensatory_stem_rescue",
+    "wt_seq": "CUCUUAUCAAGAGCAGAGGGACUGCUCUGCGAAAGAUAAGAG",
+    "break_seq": "CUCAUAUCAAGAGCAGAGGGACUGCUCUGCGAAAGAUAAGAG",
+    "rescue_seq": "CUCAUAUCAAGAGCAGAGGGACUGCUCUGCGAAAGAUAUGAG",
+    "null_seq": "CUCAAGCUAGGAACUCGAGAAGAAUCUAUGGAGAGCUUGCAG",
+    "structure_dotbracket": "((((((((....((((((......))))))....))))))))",
+    "edited_positions": [
+      3,
+      38
+    ],
+    "expected_wt_higher": true,
+    "description": "SAM_I_Riboswitch_Helix: pair (3,38) U-A -> break AxA (d=1) -> rescue A-U (d=2)",
+    "metadata": {}
+  },
+  {
+    "quartet_id": "UAUG-01",
+    "family": "Human_5UTR_Scanning_Leader",
+    "mechanism": "uaug_reading_frame_epistasis",
+    "wt_seq": "AGGACCAAGACCUCAACCAGCAAGCCACCAUGGGC",
+    "break_seq": "AGGACCAUGACCUCAACCAGCAAGCCACCAUGGGC",
+    "rescue_seq": "AGGACCAUGACCUGAACCAGCAAGCCACCAUGGGC",
+    "null_seq": "AUCACAGCCCCCUGCACAAGACAGGGGAAACAGCC",
+    "structure_dotbracket": "...................................",
+    "edited_positions": [
+      7,
+      13
+    ],
+    "expected_wt_higher": true,
+    "description": "Human_5UTR_Scanning_Leader: out-of-frame uAUG created at nt 6 (d=1 oORF repression) -> epistatic in-frame UGA termination at nt 12 (d=2 rescue)",
+    "metadata": {}
+  },
+  {
+    "quartet_id": "UAUG-02",
+    "family": "Human_5UTR_Scanning_Leader",
+    "mechanism": "uaug_reading_frame_epistasis",
+    "wt_seq": "AGGCCAACGACCUCAGACAGCCAGCCACCAUGGCU",
+    "break_seq": "AGGCCAAUGACCUCAGACAGCCAGCCACCAUGGCU",
+    "rescue_seq": "AGGCCAAUGACCUGAGACAGCCAGCCACCAUGGCU",
+    "null_seq": "AGACAUGGCAGACUCAGGCCCAGCACCGCCAACCU",
+    "structure_dotbracket": "...................................",
+    "edited_positions": [
+      7,
+      13
+    ],
+    "expected_wt_higher": true,
+    "description": "Human_5UTR_Scanning_Leader: out-of-frame uAUG created at nt 6 (d=1 oORF repression) -> epistatic in-frame UGA termination at nt 12 (d=2 rescue)",
+    "metadata": {}
+  },
+  {
+    "quartet_id": "UAUG-03",
+    "family": "Human_5UTR_Scanning_Leader",
+    "mechanism": "uaug_reading_frame_epistasis",
+    "wt_seq": "AGGAACCAAGACUUAAACUCCAAGCCACCAUGGUG",
+    "break_seq": "AGGAACCAUGACUUAAACUCCAAGCCACCAUGGUG",
+    "rescue_seq": "AGGAACCAUGACUUGAACUCCAAGCCACCAUGGUG",
+    "null_seq": "AAACAAACCCCAGCUCAUAAGAGACACCUGGGUUG",
+    "structure_dotbracket": "...................................",
+    "edited_positions": [
+      8,
+      14
+    ],
+    "expected_wt_higher": true,
+    "description": "Human_5UTR_Scanning_Leader: out-of-frame uAUG created at nt 7 (d=1 oORF repression) -> epistatic in-frame UGA termination at nt 13 (d=2 rescue)",
+    "metadata": {}
+  },
+  {
+    "quartet_id": "UAUG-04",
+    "family": "Human_5UTR_Scanning_Leader",
+    "mechanism": "uaug_reading_frame_epistasis",
+    "wt_seq": "AGGACUACGGAUUGCAACACCAAGCCACCAUGAGC",
+    "break_seq": "AGGACUAUGGAUUGCAACACCAAGCCACCAUGAGC",
+    "rescue_seq": "AGGACUAUGGAUUGAAACACCAAGCCACCAUGAGC",
+    "null_seq": "ACACACACUGAACGAGAUUGCCAUAAGGCCCAGGC",
+    "structure_dotbracket": "...................................",
+    "edited_positions": [
+      7,
+      14
+    ],
+    "expected_wt_higher": true,
+    "description": "Human_5UTR_Scanning_Leader: out-of-frame uAUG created at nt 6 (d=1 oORF repression) -> epistatic in-frame UGA termination at nt 12 (d=2 rescue)",
+    "metadata": {}
+  },
+  {
+    "quartet_id": "UAUG-05",
+    "family": "Human_5UTR_Scanning_Leader",
+    "mechanism": "uaug_reading_frame_epistasis",
+    "wt_seq": "AGGCUCACAAGGCUCAACUACAAAGCCACCAUGGCC",
+    "break_seq": "AGGCUCACAUGGCUCAACUACAAAGCCACCAUGGCC",
+    "rescue_seq": "AGGCUCACAUGGCUUAACUACAAAGCCACCAUGGCC",
+    "null_seq": "AUGGCAAAGCAGGGCUAACUCACCACUCAGCAACCC",
+    "structure_dotbracket": "....................................",
+    "edited_positions": [
+      9,
+      14
+    ],
+    "expected_wt_higher": true,
+    "description": "Human_5UTR_Scanning_Leader: out-of-frame uAUG created at nt 8 (d=1 oORF repression) -> epistatic in-frame UAA termination at nt 14 (d=2 rescue)",
+    "metadata": {}
+  }
+]

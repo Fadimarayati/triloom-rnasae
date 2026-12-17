@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 490" width="1140" height="490" style="font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;background:#fafbf8">
+<rect x="0" y="0" width="1140" height="490" fill="#fafbf8"/>
+<text x="32" y="34" font-size="18" font-weight="700" fill="#162b22">Triloom RNASAE — Sparse Autoencoder Pareto Frontier &amp; Causal Activation Steering</text>
+<text x="32" y="54" font-size="12" fill="#4f635a">TopK &amp; JumpReLU SAEs (d_sae=384, 4x overcomplete) · Residual-Stream PyTorch Hooks · Evaluated on 20 Triloom RNAdversary Quartets</text>
+<rect x="36" y="80" width="496" height="330" rx="8" fill="#ffffff" stroke="#d5dfd9"/>
+<text x="52" y="106" font-size="13.5" font-weight="700" fill="#162b22">A. SAE Sparsity vs. Reconstruction Faithfulness (L0 vs. R²)</text>
+<line x1="94" y1="356" x2="500" y2="356" stroke="#9db0a6" stroke-width="1.2"/>
+<line x1="94" y1="128" x2="94" y2="356" stroke="#9db0a6" stroke-width="1.2"/>
+<line x1="94" y1="356.0" x2="500" y2="356.0" stroke="#eef3f0" stroke-width="1"/>
+<text x="86" y="360.0" font-size="10" text-anchor="end" fill="#5c6e66">0.52</text>
+<line x1="94" y1="299.0" x2="500" y2="299.0" stroke="#eef3f0" stroke-width="1"/>
+<text x="86" y="303.0" font-size="10" text-anchor="end" fill="#5c6e66">0.64</text>
+<line x1="94" y1="242.0" x2="500" y2="242.0" stroke="#eef3f0" stroke-width="1"/>
+<text x="86" y="246.0" font-size="10" text-anchor="end" fill="#5c6e66">0.76</text>
+<line x1="94" y1="185.0" x2="500" y2="185.0" stroke="#eef3f0" stroke-width="1"/>
+<text x="86" y="189.0" font-size="10" text-anchor="end" fill="#5c6e66">0.88</text>
+<line x1="94" y1="128.0" x2="500" y2="128.0" stroke="#eef3f0" stroke-width="1"/>
+<text x="86" y="132.0" font-size="10" text-anchor="end" fill="#5c6e66">1.00</text>
+<polyline fill="none" stroke="#186a4b" stroke-width="2.6" points="149.8,147.6 205.5,134.8 261.3,131.3 428.6,128.8"/>
+<circle cx="149.8" cy="147.6" r="5" fill="#186a4b" stroke="#fff" stroke-width="1.5"/>
+<text x="156.8" y="151.6" font-size="10" font-weight="600" fill="#162b22">k=4 (0.959)</text>
+<circle cx="205.5" cy="134.8" r="5" fill="#186a4b" stroke="#fff" stroke-width="1.5"/>
+<text x="212.5" y="138.8" font-size="10" font-weight="600" fill="#162b22">k=8 (0.986)</text>
+<circle cx="261.3" cy="131.3" r="5" fill="#186a4b" stroke="#fff" stroke-width="1.5"/>
+<text x="268.3" y="135.3" font-size="10" font-weight="600" fill="#162b22">k=12 (0.993)</text>
+<circle cx="428.6" cy="128.8" r="5" fill="#186a4b" stroke="#fff" stroke-width="1.5"/>
+<text x="435.6" y="132.8" font-size="10" font-weight="600" fill="#162b22">k=24 (0.998)</text>
+<rect x="197.3" y="129.8" width="10" height="10" rx="2" fill="#2c6f8e" stroke="#fff" stroke-width="1.5"/>
+<text x="210.3" y="128.8" font-size="10" font-weight="600" fill="#2c6f8e">JumpReLU (L0=7.8, R²=0.986)</text>
+<text x="297.0" y="388" font-size="11" text-anchor="middle" fill="#42574e">Mean Active Latents per Token (L0 Sparsity)</text>
+<text x="52" y="242.0" font-size="10.5" fill="#186a4b" transform="rotate(-90 52 242.0)" text-anchor="middle">Explained Variance (R² / FVE)</text>
+<rect x="552" y="80" width="552" height="330" rx="8" fill="#ffffff" stroke="#d5dfd9"/>
+<text x="568" y="106" font-size="13.5" font-weight="700" fill="#162b22">B. Causal SAE Interventions on 20 Triloom RNAdversary Quartets</text>
+<line x1="586" y1="314" x2="1082" y2="314" stroke="#9db0a6" stroke-width="1.2"/>
+<rect x="599.0" y="228.2" width="31.8" height="85.8" rx="3" fill="#7c8f87"/>
+<text x="614.9" y="223.2" font-size="9.2" font-weight="600" text-anchor="middle" fill="#162b22">55%</text>
+<rect x="634.8" y="228.2" width="31.8" height="85.8" rx="3" fill="#2c6f8e"/>
+<text x="650.8" y="223.2" font-size="9.2" font-weight="600" text-anchor="middle" fill="#162b22">55%</text>
+<rect x="670.7" y="251.6" width="31.8" height="62.4" rx="3" fill="#b84a39"/>
+<text x="686.6" y="246.6" font-size="9.2" font-weight="600" text-anchor="middle" fill="#162b22">40%</text>
+<rect x="706.5" y="228.2" width="31.8" height="85.8" rx="3" fill="#186a4b"/>
+<text x="722.4" y="223.2" font-size="9.2" font-weight="600" text-anchor="middle" fill="#162b22">55%</text>
+<text x="668.7" y="332" font-size="10.5" font-weight="600" text-anchor="middle" fill="#32463d">Epistatic Rescue</text>
+<rect x="764.3" y="189.2" width="31.8" height="124.8" rx="3" fill="#7c8f87"/>
+<text x="780.2" y="184.2" font-size="9.2" font-weight="600" text-anchor="middle" fill="#162b22">0.80</text>
+<rect x="800.2" y="189.2" width="31.8" height="124.8" rx="3" fill="#2c6f8e"/>
+<text x="816.1" y="184.2" font-size="9.2" font-weight="600" text-anchor="middle" fill="#162b22">0.80</text>
+<rect x="836.0" y="190.5" width="31.8" height="123.5" rx="3" fill="#b84a39"/>
+<text x="851.9" y="185.5" font-size="9.2" font-weight="600" text-anchor="middle" fill="#162b22">0.79</text>
+<rect x="871.8" y="189.9" width="31.8" height="124.1" rx="3" fill="#186a4b"/>
+<text x="887.8" y="184.9" font-size="9.2" font-weight="600" text-anchor="middle" fill="#162b22">0.80</text>
+<text x="834.0" y="332" font-size="10.5" font-weight="600" text-anchor="middle" fill="#32463d">Shortcut Reliance (↓)</text>
+<rect x="929.7" y="291.2" width="31.8" height="22.8" rx="3" fill="#7c8f87"/>
+<text x="945.6" y="286.2" font-size="9.2" font-weight="600" text-anchor="middle" fill="#162b22">0.36</text>
+<rect x="965.5" y="291.3" width="31.8" height="22.7" rx="3" fill="#2c6f8e"/>
+<text x="981.4" y="286.3" font-size="9.2" font-weight="600" text-anchor="middle" fill="#162b22">0.36</text>
+<rect x="1001.3" y="294.0" width="31.8" height="20.0" rx="3" fill="#b84a39"/>
+<text x="1017.2" y="289.0" font-size="9.2" font-weight="600" text-anchor="middle" fill="#162b22">0.32</text>
+<rect x="1037.2" y="290.7" width="31.8" height="23.3" rx="3" fill="#186a4b"/>
+<text x="1053.1" y="285.7" font-size="9.2" font-weight="600" text-anchor="middle" fill="#162b22">0.37</text>
+<text x="999.3" y="332" font-size="10.5" font-weight="600" text-anchor="middle" fill="#32463d">Eulerian Sens. (ESR)</text>
+<rect x="578" y="347" width="11" height="11" rx="2" fill="#7c8f87"/>
+<text x="593" y="356" font-size="10.2" fill="#162b22">Baseline</text>
+<rect x="710" y="347" width="11" height="11" rx="2" fill="#2c6f8e"/>
+<text x="725" y="356" font-size="10.2" fill="#162b22">SAE Recon</text>
+<rect x="842" y="347" width="11" height="11" rx="2" fill="#b84a39"/>
+<text x="857" y="356" font-size="10.2" fill="#162b22">Ablate Struct</text>
+<rect x="974" y="347" width="11" height="11" rx="2" fill="#186a4b"/>
+<text x="989" y="356" font-size="10.2" fill="#162b22">Steer (+Struct/-GC)</text>
+<rect x="36" y="426" width="1068" height="44" rx="7" fill="#eef5f1" stroke="#c8dbd0"/>
+<text x="54" y="453" font-size="12" font-weight="600" fill="#162b22">Feature Atlas (TopK k=12): 122/384 active latents (dead=68.2%) · 5 high-purity monosemantic biological features (|r| ≥ 0.30) · Error-Preserving Residual-Stream Steering Verified</text>
+</svg>
