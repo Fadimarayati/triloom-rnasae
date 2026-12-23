@@ -1,5 +1,12 @@
 # Triloom RNASAE
 
+[![CI](https://github.com/Fadimarayati/triloom-rnasae/actions/workflows/ci.yml/badge.svg)](https://github.com/Fadimarayati/triloom-rnasae/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![HF Model](https://img.shields.io/badge/🤗%20Model-triloom--rnasae--topk-yellow.svg)](https://huggingface.co/fadimarayati/triloom-rnasae-topk)
+[![HF Dataset](https://img.shields.io/badge/🤗%20Dataset-triloom--rnasae--feature--atlas-orange.svg)](https://huggingface.co/datasets/fadimarayati/triloom-rnasae-feature-atlas)
+[![HF Space](https://img.shields.io/badge/🤗%20Space-triloom--rnasae--explorer-blueviolet.svg)](https://huggingface.co/spaces/fadimarayati/triloom-rnasae-explorer)
+
 **Mechanistic Interpretability, TopK & JumpReLU Sparse Autoencoders (SAEs), Automated Biological Feature Atlases, and Causal Activation Steering for HuggingFace RNA Transformers**
 
 *Developed by [Triloom Bio LLC](https://github.com/Fadimarayati)* · **Hugging Face:** [Model (`safetensors`)](https://huggingface.co/fadimarayati/triloom-rnasae-topk) · [Feature Atlas Dataset](https://huggingface.co/datasets/fadimarayati/triloom-rnasae-feature-atlas) · [Interactive Space](https://huggingface.co/spaces/fadimarayati/triloom-rnasae-explorer)
@@ -89,6 +96,20 @@ src/triloom_rnasae/
 docs/methodology.md          Mathematical derivations (TopK AuxK, JumpReLU STE, DFA, patching)
 benchmarks/                  Executed JSON report, Markdown tables, Parquet Feature Atlas & SVG
 tests/test_rnasae.py         AutoModel/safetensors, unit-norm/grad-proj, STE, hooks & steering tests
+```
+
+## Citation
+
+If you use **Triloom RNASAE** or its Hugging Face checkpoints and Feature Atlas in your research, please cite via [`CITATION.cff`](CITATION.cff):
+
+```bibtex
+@software{marayati2026triloom_rnasae,
+  author  = {Marayati, Bahjat Fadi},
+  title   = {Triloom RNASAE: Mechanistic Interpretability, TopK & JumpReLU Sparse Autoencoders, and Causal Activation Steering for HuggingFace RNA Transformers},
+  year    = {2026},
+  version = {0.2.1},
+  url     = {https://github.com/Fadimarayati/triloom-rnasae}
+}
 ```
 
 ## License
