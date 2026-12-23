@@ -10,6 +10,7 @@ from datasets import load_dataset
 from transformers import AutoConfig, AutoModel
 
 from triloom_rnasae import (
+    __version__,
     RNABackboneConfig,
     RNAMaskedBackbone,
     RNASAEConfig,
@@ -22,6 +23,7 @@ from triloom_rnasae import (
     generate_structured_rna_corpus,
     harvest_hook_activations,
     load_rnadversary_quartets,
+    resolve_transformer_layer,
     run_causal_steering_suite,
     train_rna_backbone,
     train_sae,
@@ -138,3 +140,50 @@ def test_end_to_end_harvest_train_atlas_parquet_and_steering(tmp_path: Path) -> 
     assert "feature_atlas/test-00000-of-00001.parquet" in checksums
     reloaded = load_dataset("parquet", data_files={"test": str(tmp_path / "atlas/data/feature_atlas/test-00000-of-00001.parquet")})
     assert len(reloaded["test"]) == len(feats)
+
+
+def test_external_rna_fm_layer_resolution_and_steering_modes() -> None:
+    class _DummyBlock(torch.nn.Module):
+        pass
+
+    class _DummyEncoder(torch.nn.Module):
+        def __init__(self) -> None:
+            super().__init__()
+            self.layer = torch.nn.ModuleList([_DummyBlock(), _DummyBlock()])
+
+    class _DummyRNAFM(torch.nn.Module):
+        def __init__(self) -> None:
+            super().__init__()
+            self.rnafm = torch.nn.Module()
+            self.rnafm.encoder = _DummyEncoder()
+
+    class _DummyRiNALMo(torch.nn.Module):
+        def __init__(self) -> None:
+            super().__init__()
+            self.rinalmo = torch.nn.Module()
+            self.rinalmo.transformer = torch.nn.Module()
+            self.rinalmo.transformer.blocks = torch.nn.ModuleList([_DummyBlock(), _DummyBlock()])
+
+    rnafm = _DummyRNAFM()
+    rinalmo = _DummyRiNALMo()
+    assert resolve_transformer_layer(rnafm, 1) is rnafm.rnafm.encoder.layer[1]
+    assert resolve_transformer_layer(rinalmo, 0) is rinalmo.rinalmo.transformer.blocks[0]
+
+    torch.manual_seed(17)
+    bb = RNAMaskedBackbone(RNABackboneConfig(hidden_size=48, intermediate_size=96, num_hidden_layers=2, num_attention_heads=4)).eval()
+    sae = RNASparseAutoencoder(RNASAEConfig(d_in=48, d_sae=128, architecture="topk", k=8, hook_layer=1)).eval()
+    ids, mask = collate_rna_batch(["GGGCUCGCUUCCAGUGUGAAGCGGAAC"])
+
+    with torch.no_grad():
+        base_fit, _ = bb.predict_sequence_fitness(ids, mask)
+        with apply_sae_steering_hook(
+            bb,
+            1,
+            sae,
+            SteeringIntervention(scale_factors={0: 2.0}, add_offsets={1: 0.5}, replace_with_reconstruction=True),
+        ):
+            steered_fit, _ = bb.predict_sequence_fitness(ids, mask)
+        assert torch.isfinite(steered_fit).all()
+        assert torch.max(torch.abs(base_fit - steered_fit)).item() > 1e-4
+
+    assert __version__ == "0.2.1"
